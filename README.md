@@ -11,7 +11,7 @@ I work on rocket engines, help companies with hard decisions, and build tools fo
 |---|---|
 | **Triple Point**<br>Founder and Proprietor, since 2025 | An engineer, an accountant and a strategist walk into a meeting, each with a different number. Triple Point gets them onto the same one |
 | **Abyom SpaceTech**<br>Vice President of Technology | Engines that can throttle, stop and light again, for rockets that are meant to come back |
-| **Roecket School**<br>An initiative of Triple Point, still in planning | It is rocket science, just explained so a child can follow it |
+| **Roecket School**<br>An initiative of Triple Point | It is rocket science, just explained so a child can follow it. Nine short missions in 3D, free, at [roecketschool.triplepoint.one](https://roecketschool.triplepoint.one) |
 
 ## What I actually touch
 
@@ -34,6 +34,8 @@ So far that has taken 250+ hot-fire tests on two demonstrator engines. Another 8
 ## The Roe tools
 
 I'm just another engineer who wanted the everyday work to be less of a chore. Each of these began as a problem I had, and I doubt I'm the only one. They work through a desktop interface or inside the software they help with, along with your favourite AI companions.
+
+I'm a Mac person, so all five are made for the Mac first. The iPhone and the watch tag along, and Windows and Linux help with the heavy lifting.
 
 <table>
   <tr>
