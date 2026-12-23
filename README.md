@@ -65,7 +65,7 @@ I'm a Mac person, so all five are made for the Mac first. The iPhone and the wat
   <tr>
     <td width="90" align="center"><img src="media/roeverge.png" alt="RoeVerge's icon, drawn in dots" width="64"></td>
     <td><strong>RoeVerge</strong><br>It learns from every solve</td>
-    <td>The software lives on a workstation, the solver on a cluster, and I live on a Mac</td>
+    <td>Every CFD run teaches you something. Then next time comes, and nobody remembers</td>
   </tr>
 </table>
 
