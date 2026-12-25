@@ -35,7 +35,7 @@ So far that has taken 250+ hot-fire tests on two demonstrator engines. Another 8
 
 I'm just another engineer who wanted the everyday work to be less of a chore. Each of these began as a problem I had, and I doubt I'm the only one. They work through a desktop interface or inside the software they help with, along with your favourite AI companions.
 
-I'm a Mac person, so all five are made for the Mac first. The iPhone and the watch tag along, and Windows and Linux help with the heavy lifting.
+I'm a Mac person, so all five are made for the Mac first. The phones and the watch tag along, and Windows and Linux help with the heavy lifting.
 
 <table>
   <tr>
