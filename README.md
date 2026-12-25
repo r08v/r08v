@@ -9,7 +9,7 @@ I work on rocket engines, help companies with hard decisions, and build tools fo
 
 | What I do | What it's about |
 |---|---|
-| **Triple Point**<br>Founder and Proprietor, since 2025 | An engineer, an accountant and a strategist walk into a meeting, each with a different number. Triple Point gets them onto the same one |
+| **[Triple Point](https://github.com/triplepoint-one)**<br>Founder and Proprietor, since 2025 | An engineer, an accountant and a strategist walk into a meeting, each with a different number. Triple Point gets them onto the same one |
 | **Abyom SpaceTech**<br>Vice President of Technology | Engines that can throttle, stop and light again, for rockets that are meant to come back |
 | **Roecket School**<br>An initiative of Triple Point | It is rocket science, just explained so a child can follow it. Nine short missions in 3D, free, at [roecketschool.triplepoint.one](https://roecketschool.triplepoint.one) |
 
